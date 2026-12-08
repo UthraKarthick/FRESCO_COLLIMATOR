@@ -9,3 +9,4 @@
 - Added sound effects and animations
 - Added mobile touch controls
 - Published using GitHub Pages
+Final project release preparation completed.
