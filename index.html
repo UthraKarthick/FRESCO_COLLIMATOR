@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>FRESCO COLLIMATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>FRESCO COLLIMATOR</h1>
+            <p>A Renaissance Stealth Puzzle Adventure</p>
+        </header>
+
+        <section class="hud">
+            <div class="hud-item"><span>LEVEL</span><strong id="levelDisplay">01</strong></div>
+            <div class="hud-item"><span>COLLIMATOR</span><strong id="angleDisplay">0°</strong></div>
+            <div class="hud-item"><span>TARGETS</span><strong id="targetCount">0 / 1</strong></div>
+            <div class="hud-item"><span>LIGHT STATUS</span><strong id="lightStatus">ALIGNING</strong></div>
+            <div class="hud-item"><span>PLAYER LIVES</span><strong id="livesDisplay">3</strong></div>
+        </section>
+
+        <main>
+            <canvas id="gameCanvas" width="900" height="550">
+                Your browser does not support HTML5 Canvas.
+            </canvas>
+        </main>
+
+        <section class="controls">
+            <p><b>MOVE:</b> Arrow Keys / A / D</p>
+            <p><b>JUMP:</b> Space / W / Up</p>
+            <p><b>ROTATE LIGHT:</b> Q / E</p>
+            <p><b>RESTART:</b> R</p>
+        </section>
+
+        <section class="mobile-controls">
+            <div class="move-buttons">
+                <button id="leftBtn">◀</button>
+                <button id="rightBtn">▶</button>
+            </div>
+            <div class="action-buttons">
+                <button id="rotateLeftBtn">↶</button>
+                <button id="jumpBtn">⬆ JUMP</button>
+                <button id="rotateRightBtn">↷</button>
+            </div>
+        </section>
+
+        <button id="nextLevelButton" hidden>NEXT LEVEL</button>
+        <button id="restartButton">RESTART GAME</button>
+
+        <footer>
+            <p>Align the light. Navigate the danger. Complete the challenge.</p>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
