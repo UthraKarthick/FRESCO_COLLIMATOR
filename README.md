@@ -25,3 +25,9 @@ A 2D browser-based puzzle platform game.
 
 ## How to Play
 Open index.html in a browser using Live Server.
+## Version Information
+
+- Project: FRESCO COLLIMATOR
+- Version: 1.0.0
+- Platform: Web Browser
+- Status: Playable Release
